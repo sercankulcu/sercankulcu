@@ -1,40 +1,41 @@
-# 👋 Hi, I'm Sercan Kulcu
+# Sercan Külcü
 
-I'm a passionate developer with a love for coding, learning, and building innovative projects. My interests span **Java**, **C/C++**, **wireless communication**, and creating fun JavaScript games. Welcome to my GitHub!
+Assistant Professor of Computer Engineering at Giresun University, with software engineering
+experience in embedded, real-time and distributed systems since 2005. My research covers deep
+learning based object detection in radar and sonar imagery, biomedical and agricultural image
+analysis, and wireless network protocols.
 
-[![GitHub Stats](https://github-readme-stats.vercel.app/api?username=sercankulcu&show_icons=true&theme=radical)](https://github.com/sercankulcu)  
-![Visitor Count](https://visitor-badge.laobi.icu/badge?page_id=sercankulcu.sercankulcu)
+Course notes, slides, textbooks and free browser tools are on my site:
+**[sercankulcu.github.io](https://sercankulcu.github.io)**
 
-## 🚀 About Me
-- 💻 Enthusiastic about programming in **Java**, **C/C++**, and exploring **wireless communication** technologies.
-- 🌱 Currently learning **operating systems concepts** to deepen my systems programming knowledge.
-- 💞️ Looking to collaborate on **Java example codes** and open-source projects.
-- 🎮 Building simple, fun JavaScript games at [dorukdayim](https://dorukdayim.netlify.app/).
-- 🌍 Showcasing my work through my [Portfolio](https://sercankulcu.github.io/).
-- You can sponsor my work by donating via:
-- <a href="https://www.buymeacoffee.com/sercankulc"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=sercankulc&button_colour=FFDD00&font_colour=000000&font_family=Cookie&outline_colour=000000&coffee_colour=ffffff" /></a>
+## Course code
 
-## 🛠️ Skills
-- **Languages**: Java, C, C++, JavaScript, Python
-- **Domains**: Wireless Communication, Systems Programming, Web Development
-- **Tools**: Git, GitHub, VS Code, Netlify
-- **Other**: API Integration, Game Development, Operating Systems Basics
+Each course has a code repository whose programs follow the slides chapter by chapter, in a
+Turkish and an English edition.
 
-## 📚 Featured Projects
-Here are some projects that highlight my work:
+| Course | Turkish edition | English edition |
+|---|---|---|
+| [Programming with C](https://sercankulcu.github.io/teaching/programming-with-c/) | — | [programming-with-c](https://github.com/sercankulcu/programming-with-c) |
+| [Computer Fundamentals and Introduction to Programming](https://sercankulcu.github.io/teaching/computer-and-introduction-to-programming/) | [computer-programming-java](https://github.com/sercankulcu/computer-programming-java) | [computer-programming-java-en](https://github.com/sercankulcu/computer-programming-java-en) |
+| [Object-Oriented Programming with Java](https://sercankulcu.github.io/teaching/object-oriented-programming-with-java/) | [object-oriented-programming-java](https://github.com/sercankulcu/object-oriented-programming-java) | [object-oriented-programming-java-en](https://github.com/sercankulcu/object-oriented-programming-java-en) |
+| [Data Structures](https://sercankulcu.github.io/teaching/data-structures/) | [data-structures-java](https://github.com/sercankulcu/data-structures-java) | [data-structures-java-en](https://github.com/sercankulcu/data-structures-java-en) |
+| [Data Structures and Algorithms with C](https://sercankulcu.github.io/teaching/data-structures-and-algorithms-with-c/) | [data-structures-and-algorithms-c](https://github.com/sercankulcu/data-structures-and-algorithms-c) | [data-structures-and-algorithms-c-en](https://github.com/sercankulcu/data-structures-and-algorithms-c-en) |
+| [Algorithms](https://sercankulcu.github.io/teaching/algorithms/) | [algorithms-java](https://github.com/sercankulcu/algorithms-java) | [algorithms-java-en](https://github.com/sercankulcu/algorithms-java-en) |
+| [Advanced Algorithms](https://sercankulcu.github.io/teaching/advanced-algorithms/) | [advanced-algorithms-java](https://github.com/sercankulcu/advanced-algorithms-java) | [advanced-algorithms-java-en](https://github.com/sercankulcu/advanced-algorithms-java-en) |
+| [Operating Systems](https://sercankulcu.github.io/teaching/operating-systems/) | [operating-systems-labs](https://github.com/sercankulcu/operating-systems-labs), [operating-systems-java](https://github.com/sercankulcu/operating-systems-java) | [operating-systems-labs-en](https://github.com/sercankulcu/operating-systems-labs-en), [operating-systems-java-en](https://github.com/sercankulcu/operating-systems-java-en) |
+| [Microprocessors](https://sercankulcu.github.io/teaching/microprocessors/) | [microprocessors-8086](https://github.com/sercankulcu/microprocessors-8086) | [microprocessors-8086-en](https://github.com/sercankulcu/microprocessors-8086-en) |
+| [Algorithmic Game Theory](https://sercankulcu.github.io/teaching/algorithmic-game-theory/) | [algorithmic-game-theory-python](https://github.com/sercankulcu/algorithmic-game-theory-python) | [algorithmic-game-theory-python-en](https://github.com/sercankulcu/algorithmic-game-theory-python-en) |
 
-- **[JavaScript Games](https://dorukdayim.netlify.app/)**  
-  A collection of fun, interactive JavaScript games hosted on Netlify. Try them out!  
-  🌟 [Play Now](https://dorukdayim.netlify.app/)
+## Research code
 
-- **[Portfolio Website](https://github.com/sercankulcu/sercankulcu.github.io)**  
-  My personal portfolio showcasing projects and skills, built with HTML, CSS, and JavaScript.  
-  🌟 [Live Demo](https://sercankulcu.github.io)
+- [SAHI-Colony-Counting](https://github.com/sercankulcu/SAHI-Colony-Counting): counting bacterial
+  colonies on agar plate images with YOLO and sliced inference (SAHI).
+- [Fine-Grained-Hazelnut-Classification](https://github.com/sercankulcu/Fine-Grained-Hazelnut-Classification):
+  classifying Turkish hazelnut cultivars with handcrafted features, classical ensembles and CNNs.
 
-Explore more of my work in my [Repositories](https://github.com/sercankulcu?tab=repositories)!
+Papers and presentations: [sercankulcu.github.io/publications](https://sercankulcu.github.io/publications/)
 
-## 📬 Get in Touch
-- 🌐 Visit my [Portfolio](https://sercankulcu.github.io) for more details and to contact me.
-- 🎮 Check out my JavaScript games at [dorukdayim](https://dorukdayim.netlify.app/).
-- 📝 Follow my [GitHub](https://github.com/sercankulcu) for updates on my projects.
-- ☕ Support my work on [Buy Me a Coffee](https://www.buymeacoffee.com/sercankulc)!  
+## Tools and games
+
+Free tools that run entirely in the browser (PDF, image and document utilities) and small games:
+[apps](https://sercankulcu.github.io/apps/) · [games](https://sercankulcu.github.io/games/)
